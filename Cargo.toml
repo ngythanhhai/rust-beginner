@@ -1,0 +1,11 @@
+[workspace]
+resolver = "3"
+# Every lesson and project is its own package. New folders are picked up automatically.
+members = ["lessons/*", "projects/*"]
+# sandbox/ is each learner's git-ignored workspace (scripts/sandbox.sh). It has its own
+# Cargo.lock and target/, so local experiments never change the committed Cargo.lock.
+exclude = ["templates", "sandbox"]
+
+[workspace.package]
+edition = "2024"
+rust-version = "1.85"

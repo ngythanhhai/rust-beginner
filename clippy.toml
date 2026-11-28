@@ -1,0 +1,2 @@
+# All exercise functions are `pub`; we still want clippy to suggest API improvements on them.
+avoid-breaking-exported-api = false

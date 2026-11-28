@@ -1,0 +1,10 @@
+[package]
+name = "l00-getting-started"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[features]
+# `cargo test --features solution` runs the tests against solutions/ instead of src/exercises.rs
+solution = []

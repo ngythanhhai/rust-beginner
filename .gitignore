@@ -1,0 +1,10 @@
+/target
+**/*.rs.bk
+
+# Your personal workspace: experiments, lesson copies, notes (see scripts/sandbox.sh)
+/sandbox/
+
+# Editors / OS
+.idea/
+*.swp
+.DS_Store
