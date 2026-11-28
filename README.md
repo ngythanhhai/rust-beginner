@@ -148,6 +148,7 @@ rust-beginner/
 ├── AGENTS.md                  # tutor rules for AI assistants
 ├── CLAUDE.md                  # Claude Code entry point (imports AGENTS.md)
 ├── CONTRIBUTING.md
+├── LICENSE, LICENSE-CONTENT   # MIT (code), CC BY 4.0 (content)
 ├── Cargo.toml                 # workspace: lessons/*, projects/*
 ├── .claude/commands/          # /hint /explain /review /quiz /new-lesson
 ├── docs/
@@ -170,3 +171,10 @@ rust-beginner/
 ## Contributing
 
 Fixes, new lessons, translations and better exercises are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+- **Code** (`.rs`, `.toml`, `.sh`, `.yml` and `.json` files): [MIT License](LICENSE).
+- **Written content** (all `.md` files): [CC BY 4.0](LICENSE-CONTENT). Code snippets inside the `.md` files may also be used under the MIT License.
+
+You may reuse and adapt the material, commercially too, as long as you give credit, for example: "Based on Rust Beginner by Hai Nguyen, https://github.com/ngythanhhai/rust-beginner (CC BY 4.0)".

@@ -148,6 +148,7 @@ rust-beginner/
 ├── AGENTS.md                  # quy tắc gia sư cho trợ lý AI
 ├── CLAUDE.md                  # điểm vào cho Claude Code (import AGENTS.md)
 ├── CONTRIBUTING.md
+├── LICENSE, LICENSE-CONTENT   # MIT (code), CC BY 4.0 (nội dung)
 ├── Cargo.toml                 # workspace: lessons/*, projects/*
 ├── .claude/commands/          # /hint /explain /review /quiz /new-lesson
 ├── docs/
@@ -170,3 +171,12 @@ rust-beginner/
 ## Đóng góp
 
 Mọi đóng góp đều được hoan nghênh: sửa lỗi, bài học mới, bản dịch, bài tập hay hơn. Xem [CONTRIBUTING_vi.md](CONTRIBUTING_vi.md).
+
+## Giấy phép
+
+- **Code** (các file `.rs`, `.toml`, `.sh`, `.yml` và `.json`): [MIT License](LICENSE).
+- **Nội dung** (mọi file `.md`): [CC BY 4.0](LICENSE-CONTENT). Các đoạn code nằm trong file `.md` cũng được dùng theo MIT License.
+
+Bạn được dùng lại và chỉnh sửa tài liệu, kể cả cho mục đích thương mại, miễn là ghi nguồn, ví dụ: "Dựa trên Rust Beginner của Hai Nguyen, https://github.com/ngythanhhai/rust-beginner (CC BY 4.0)".
+
+Văn bản pháp lý của hai giấy phép chỉ có bản tiếng Anh; bản tiếng Anh là bản có hiệu lực.

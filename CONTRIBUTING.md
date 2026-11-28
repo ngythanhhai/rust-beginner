@@ -47,6 +47,10 @@ With Claude Code you can run `/new-lesson 02 ownership "Ownership"`. Review ever
 - Links inside `X_vi.md` point to the `_vi` version of other guides.
 - `AGENTS.md`, `CLAUDE.md` and `.claude/` are English only: they are read by AI tools.
 
+## License of contributions
+
+By contributing, you agree that your contributions are licensed under the same terms as the repo: MIT for code and CC BY 4.0 for written content (see the License section of the [README](README.md)).
+
 ## Before opening a pull request
 
 ```bash

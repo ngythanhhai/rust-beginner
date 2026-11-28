@@ -47,6 +47,10 @@ Với Claude Code, bạn có thể chạy `/new-lesson 02 ownership "Ownership"`
 - Link trong `X_vi.md` trỏ tới bản `_vi` của các file hướng dẫn khác.
 - `AGENTS.md`, `CLAUDE.md` và `.claude/` chỉ có tiếng Anh: chúng dành cho công cụ AI đọc.
 
+## Giấy phép của phần đóng góp
+
+Khi đóng góp, bạn đồng ý rằng phần đóng góp của mình được cấp phép giống như repo: MIT cho code và CC BY 4.0 cho nội dung (xem mục Giấy phép trong [README](README_vi.md)).
+
 ## Trước khi mở pull request
 
 ```bash
